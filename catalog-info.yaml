@@ -1,0 +1,8 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: OGC-API-starter
+spec:
+  type: website
+  owner: group:default/dataprodukter
+  lifecycle: production
