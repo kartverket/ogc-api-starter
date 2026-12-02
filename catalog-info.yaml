@@ -6,3 +6,4 @@ spec:
   type: website
   owner: group:default/dataprodukter
   lifecycle: production
+  system: system:default/ogc-api
